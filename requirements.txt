@@ -1,0 +1,4 @@
+faster-whisper==1.2.1
+# Newer PyAV releases remove the metadata_errors argument used by this version.
+av==16.1.0
+numpy==2.5.5

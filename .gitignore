@@ -1,0 +1,18 @@
+# Personal course material and generated audio
+/assets/
+/content.json
+/lines.json
+/vocabulary.json
+
+# Local Python environment, speech model and mobile access credentials
+/engine/
+__pycache__/
+*.py[cod]
+*.mobileconfig
+*.cer
+*.crt
+*.key
+*.pem
+.env
+.env.*
+.DS_Store

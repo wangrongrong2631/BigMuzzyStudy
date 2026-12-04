@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4fc">
+  <title>Big Muzzy 英语探险</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div class="identity"><span class="mark" aria-hidden="true">M</span><div class="wordmark">Big Muzzy <span>英语探险</span></div></div>
+      <span class="offline"><i aria-hidden="true"></i>离线练习</span>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="hero-tag">和玛泽一起开口说英语</span>
+        <h1 id="hero-title">Big Muzzy</h1>
+        <p>听故事，学着说，开口讲出自己的英语句子。</p>
+      </div>
+    </section>
+    <div class="layout">
+      <aside class="sidebar" aria-label="剧集目录">
+        <div class="sidebar-head"><h2>故事地图</h2><span>12 集</span></div>
+        <label class="mobile-picker" for="episodes">故事地图</label><select id="episodes" class="mobile-picker"></select>
+        <nav id="chapter-list" aria-label="选择剧集"></nav>
+        <button type="button" id="nav-vocabulary" class="episode vocabulary-entry">
+          <span class="episode-number" aria-hidden="true">Aa</span><span><strong>词汇默写</strong><small>听原音、拼单词、复习错词</small></span>
+        </button>
+      </aside>
+      <section class="lesson" aria-labelledby="lesson-title">
+        <div class="lesson-heading">
+          <div><p class="episode-tag" id="episode-tag"></p><h2 id="lesson-title">正在加载练习</h2><p id="lesson-topic" class="topic"></p></div>
+          <button type="button" id="watch" class="watch" hidden><span aria-hidden="true">▶</span> 看本集动画</button>
+        </div>
+        <div id="tabs" class="tabs" aria-label="练习方式" role="tablist">
+          <button type="button" id="tab-listen" data-mode="listen" role="tab" aria-selected="true" aria-controls="practice"><span class="tab-symbol" aria-hidden="true">♪</span> 听一句</button>
+          <button type="button" id="tab-picture" data-mode="picture" role="tab" aria-selected="false" aria-controls="practice" tabindex="-1"><span class="tab-symbol landscape" aria-hidden="true">▧</span> 看图说</button>
+          <button type="button" id="tab-quiz" data-mode="quiz" role="tab" aria-selected="false" aria-controls="practice" tabindex="-1"><span class="tab-symbol" aria-hidden="true">✓</span> 做练习</button>
+        </div>
+        <div id="practice" role="tabpanel" aria-labelledby="tab-listen" tabindex="0"></div>
+        <p id="startup" role="status">正在读取本地课程…</p>
+        <audio id="original" preload="none" hidden></audio>
+      </section>
+    </div>
+  </main>
+  <dialog id="video-dialog" aria-labelledby="video-title">
+    <div class="dialog-bar"><h2 id="video-title"></h2><form method="dialog"><button type="submit" class="plain">关闭</button></form></div>
+    <video id="video" controls playsinline preload="metadata"></video>
+    <p id="video-error" class="subtle" role="status" hidden></p>
+    <p class="subtle"><a id="video-direct" target="_blank" rel="noopener">在新标签打开动画</a></p>
+  </dialog>
+</body>
+</html>
