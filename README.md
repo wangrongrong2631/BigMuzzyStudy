@@ -4,7 +4,7 @@
 
 ## 本机运行
 
-本仓库提供程序代码。运行需要自备可使用的课程数据和媒体文件。课程数据、媒体、语音模型、访问密码和证书文件均由本机管理。
+本仓库提供程序代码。运行需要自备可使用的课程数据和媒体文件。课程数据、媒体、访问密码和证书文件均由本机管理。语音模型可从本仓库的 Release 下载，后续识别在本机运行。
 
 1. 使用 Python 3.13 创建虚拟环境并安装依赖。
 
@@ -13,8 +13,8 @@
    ./engine/venv/bin/python -m pip install -r requirements.txt
    ```
 
-2. 将 [Faster Whisper base.en](https://huggingface.co/Systran/faster-whisper-base.en) 模型文件放到 `engine/model/`。启动程序使用本地模型。
-3. 将现有个人学习包里的 `content.json`、`lines.json`、`vocabulary.json` 和 `assets/` 放到项目根目录。课程音视频目录由 `server.py` 中的 `SOURCE` 指定。
+2. 双击 `下载语音模型.command`，从 [GitHub Release](https://github.com/wangrongrong2631/BigMuzzyStudy/releases/tag/speech-model-base-en) 下载并校验 Faster Whisper base.en，安装到 `engine/model/`。首次下载需要联网。
+3. 将现有个人学习包里的 `content.json`、`lines.json`、`vocabulary.json` 和 `assets/` 放到项目根目录。把原始课程文件夹 `【8】Big Muzzy 玛泽的故事` 放到项目根目录。程序优先读取这里，也兼容仍放在 Downloads 里的同名文件夹。
 4. 双击 `打开练习.command`，浏览器会打开 `http://127.0.0.1:8765/`。关闭启动窗口即可停止服务。
 
 手机与 Mac 连同一个私人 Wi-Fi 时，可以双击 `打开手机练习.command`。终端会显示访问地址和密码，首次使用时按提示安装和信任本机生成的 HTTPS 证书。

@@ -14,7 +14,9 @@ from faster_whisper.audio import decode_audio
 import numpy as np
 
 PROJECT = Path(__file__).resolve().parent
-SOURCE = Path.home() / "Downloads" / "【8】Big Muzzy 玛泽的故事"
+COURSE_FOLDER = "【8】Big Muzzy 玛泽的故事"
+PROJECT_COURSE = PROJECT / COURSE_FOLDER
+SOURCE = PROJECT_COURSE if PROJECT_COURSE.is_dir() else Path.home() / "Downloads" / COURSE_FOLDER
 PORT = 8765
 ORIGIN = f"http://127.0.0.1:{PORT}"
 MAX_AUDIO = 3 * 1024 * 1024
