@@ -1,0 +1,7 @@
+.offline-library-button { white-space: nowrap; padding: 6px 10px; color: #3b246e; }
+.library-picker { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+.library-picker label { display: grid; gap: 5px; font-size: 13px; color: #594575; }
+.library-picker select { min-width: 0; width: 100%; min-height: 42px; border: 1px solid #d5c5ed; border-radius: 8px; padding: 4px; background: white; color: #24143d; }
+#offline-library audio { width: 100%; margin: 8px 0; }
+#offline-library [data-play] { margin-top: 10px; }
+@media (max-width: 360px) { .wordmark span { display: none; } }

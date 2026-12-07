@@ -1,0 +1,200 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		157790000000000000000011 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 157790000000000000000005 /* App.swift */; };
+		157790000000000000000012 /* LocalContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 157790000000000000000006 /* LocalContent.swift */; };
+		157790000000000000000013 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 157790000000000000000008 /* Assets.xcassets */; };
+		157790000000000000000014 /* course in Resources */ = {isa = PBXBuildFile; fileRef = 157790000000000000000009 /* course */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		157790000000000000000005 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		157790000000000000000006 /* LocalContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalContent.swift; sourceTree = "<group>"; };
+		157790000000000000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		157790000000000000000008 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		157790000000000000000009 /* course */ = {isa = PBXFileReference; lastKnownFileType = folder; name = course; path = ../.build/course; sourceTree = "<group>"; };
+		15779000000000000000000A /* BigMuzzy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = BigMuzzy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		157790000000000000000018 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		157790000000000000000003 = {
+			isa = PBXGroup;
+			children = (
+				157790000000000000000005 /* App.swift */,
+				157790000000000000000006 /* LocalContent.swift */,
+				157790000000000000000007 /* Info.plist */,
+				157790000000000000000008 /* Assets.xcassets */,
+				157790000000000000000009 /* course */,
+				157790000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		157790000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				15779000000000000000000A /* BigMuzzy.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		157790000000000000000002 /* BigMuzzy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 157790000000000000000023 /* Build configuration list for PBXNativeTarget "BigMuzzy" */;
+			buildPhases = (
+				157790000000000000000017 /* Sources */,
+				157790000000000000000018 /* Frameworks */,
+				157790000000000000000019 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BigMuzzy;
+			productName = BigMuzzy;
+			productReference = 15779000000000000000000A /* BigMuzzy.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		157790000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2660;
+			};
+			buildConfigurationList = 157790000000000000000022 /* Build configuration list for PBXProject "BigMuzzy" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 157790000000000000000003;
+			productRefGroup = 157790000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				157790000000000000000002 /* BigMuzzy */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		157790000000000000000019 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				157790000000000000000013 /* Assets.xcassets in Resources */,
+				157790000000000000000014 /* course in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		157790000000000000000017 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				157790000000000000000011 /* App.swift in Sources */,
+				157790000000000000000012 /* LocalContent.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		157790000000000000000024 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		157790000000000000000025 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		157790000000000000000026 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 4H44DAN2YD;
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = study.bigmuzzy.mobile;
+				PRODUCT_NAME = BigMuzzy;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		157790000000000000000027 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 4H44DAN2YD;
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = study.bigmuzzy.mobile;
+				PRODUCT_NAME = BigMuzzy;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		157790000000000000000022 /* Build configuration list for PBXProject "BigMuzzy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				157790000000000000000024 /* Debug */,
+				157790000000000000000025 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		157790000000000000000023 /* Build configuration list for PBXNativeTarget "BigMuzzy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				157790000000000000000026 /* Debug */,
+				157790000000000000000027 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 157790000000000000000001 /* Project object */;
+}

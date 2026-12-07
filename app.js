@@ -325,7 +325,7 @@ function renderQuiz(list, i) {
     <p class="english" lang="en">${escape(q.prompt)}</p></div>
     <form class="answer-form" id="quiz-form">${options}<div class="form-buttons"><button type="submit" class="primary">检查答案</button></div></form>` +
     feedbackArea() +
-    `<p class="subtle quiz-meta">改编自英文练习册第 ${episode.book} 册，PDF 第 ${q.page} 页</p>` +
+    `<p class="subtle quiz-meta">${q.page ? `改编自英文练习册第 ${episode.book} 册，PDF 第 ${q.page} 页` : "本集巩固练习"}</p>` +
     paging(i, list.length, "题", true);
 }
 
@@ -545,13 +545,18 @@ async function finishRecording(session, blob) {
   try {
     if (!blob.size) throw new Error("这次没有录到声音，请再试一次。");
     takeUrl = URL.createObjectURL(blob);
-    const response = await fetch("/transcribe", {
-      method: "POST", body: blob, signal: controller.signal, cache: "no-store",
-      headers: { "Content-Type": blob.type || "audio/webm" },
-    });
-    const result = await response.json();
+    let result;
+    if (typeof window.transcribeOnDevice === "function") {
+      result = { text: await window.transcribeOnDevice(blob, controller.signal) };
+    } else {
+      const response = await fetch("/transcribe", {
+        method: "POST", body: blob, signal: controller.signal, cache: "no-store",
+        headers: { "Content-Type": blob.type || "audio/webm" },
+      });
+      result = await response.json();
+      if (!response.ok) throw new Error(result.error || "本地识别失败，请再试一次。");
+    }
     if (session.generation !== generation) return;
-    if (!response.ok) throw new Error(result.error || "本地识别失败，请再试一次。");
     status("");
     if (!englishWords(result.text).length) {
       showFeedback("还没听清楚", "<p>靠近麦克风，说完再按「结束录音」。</p>", true);
